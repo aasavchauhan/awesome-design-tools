@@ -232,6 +232,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
 | [Accessibility Insights](https://accessibilityinsights.io)      | Accessibility auditing and testing tools from Microsoft           | Free        |
 | [axe DevTools](https://deque.com/axe/devtools/)                 | Browser extension for automated accessibility testing             | Free / Paid |
+| [Ceshousu Color Contrast](https://ceshousu.com/en/color-contrast-wcag-checker/) | WCAG 2.2 AA/AAA relative luminance contrast checker with real-time grading | Free        |
 | [Color Oracle](https://colororacle.org)                         | Color blindness simulator for any screen                          | Free        |
 | [Colour & Contrast](https://colourcontrast.cc)                  | Contrast ratio checker with WCAG levels                           | Free        |
 | [Inclusive Components](https://inclusive-components.design)     | Accessible UI patterns with examples                              | Free        |
