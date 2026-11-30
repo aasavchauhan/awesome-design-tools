@@ -263,20 +263,20 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Stock photos, mockups, image editing, and optimization.
 
-| Tool                                         | Description                                                              | Pricing     |
-| ------                                       | -------------                                                            | ---------   |
-| [AppScreen](https://appscreen.pro)           | App Store and Google Play screenshot editor with device frames           | Free / Paid |
-| [Cleanup.pictures](https://cleanup.pictures) | AI-powered image object removal tool                                     | Free / Paid |
-| [Ls.graphics](https://ls.graphics)           | Device mockups and scene creators                                        | Free / Paid |
-| [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local animated GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
-| [Pexels](https://pexels.com)                 | Free stock photos and videos                                             | Free        |
-| [Photopea](https://photopea.com)             | Free browser-based image editor with Photoshop-compatible format support | Free        |
-| [Pixlr](https://pixlr.com)                   | Online photo editor and AI image tools                                   | Free / Paid |
-| [Shots](https://shots.so)                    | Browser-based mockup creator for polished product screenshots            | Free / Paid |
-| [Smartmockups](https://smartmockups.com)     | Browser-based mockup generator                                           | Free / Paid |
-| [Squoosh](https://squoosh.app)               | Open-source image compression by Google                                  | Free        |
-| [SVGator](https://svgator.com)               | SVG animation tool without code                                          | Free / Paid |
-| [Unsplash](https://unsplash.com)             | High-quality free photos for commercial use                              | Free        |
+| Tool                                               | Description                                                                | Pricing     |
+| -------------------------------------------------- | -------------------------------------------------------------------------- | ----------- |
+| [AppScreen](https://appscreen.pro)                 | App Store and Google Play screenshot editor with device frames             | Free / Paid |
+| [Cleanup.pictures](https://cleanup.pictures)       | AI-powered image object removal tool                                       | Free / Paid |
+| [Ls.graphics](https://ls.graphics)                 | Device mockups and scene creators                                          | Free / Paid |
+| [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
+| [Pexels](https://pexels.com)                       | Free stock photos and videos                                               | Free        |
+| [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support   | Free        |
+| [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                     | Free / Paid |
+| [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
+| [Smartmockups](https://smartmockups.com)           | Browser-based mockup generator                                             | Free / Paid |
+| [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
+| [SVGator](https://svgator.com)                     | SVG animation tool without code                                            | Free / Paid |
+| [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                | Free        |
 
 ---
 
