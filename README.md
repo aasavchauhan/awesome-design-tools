@@ -64,7 +64,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Core design applications for creating UI/UX work.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                               | Description                                                                         | Platform              | Pricing            |
 | ------                                                    | -------------                                                                     | ----------            | ---------          |
 | [Affinity Designer](https://affinity.serif.com/designer/) | Vector and raster design app for UI and illustration work                         | macOS, Windows, iPad  | One-time           |
 | [Canva](https://canva.com)                                | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
@@ -82,7 +82,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for mapping flows, wireframing, and building interactive prototypes.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                 | Description                                                         | Platform       | Pricing     |
 | ------                               | -------------                                                       | ----------     | ---------   |
 | [Axure RP](https://axure.com)        | Advanced wireframing and prototyping with logic and documentation   | macOS, Windows | Paid        |
 | [Balsamiq](https://balsamiq.com)     | Low-fidelity, sketch-style wireframing tool                         | Web, Desktop   | Paid        |
@@ -120,7 +120,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Generate, explore, and manage color palettes and tokens.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                                         | Description                                                                         | Pricing     |
 | ------                                                              | -------------                                                   | ---------   |
 | [Adobe Color](https://color.adobe.com)                              | Color wheel, palette exploration, and trend library by Adobe    | Free        |
 | [Atmos](https://atmos.style)                                        | Color system builder for design systems and tokens              | Free / Paid |
@@ -141,7 +141,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Font discovery, pairing, and typographic scale tools.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                      | Description                                         | Pricing     |
 | ------                                    | -------------                                       | --------- |
 | [Archetype](https://archetypeapp.com)     | Design system font pairing and type scale tool      | Free      |
 | [Fontjoy](https://fontjoy.com)            | AI-powered font pairing generator                   | Free      |
@@ -161,7 +161,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > AI tools that enhance, automate, or assist the design process.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                           | Description                                                                                                              | Pricing     |
 | ------                                         | -------------                                                                                                            | ---------   |
 | [Creatie](https://creatie.ai)                  | AI-native product design tool with generation capabilities                                                               | Free / Paid |
 | [Figma AI](https://figma.com/ai)               | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
@@ -226,7 +226,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for building and auditing inclusive, WCAG-compliant designs.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                                            | Description                                                                         | Pricing     |
 | ------                                                          | -------------                                                     | ---------   |
 | [A11y Project](https://a11yproject.com)                         | Community-driven accessibility resource and checklist             | Free        |
 | [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
@@ -263,20 +263,20 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Stock photos, mockups, image editing, and optimization.
 
-| Tool                                               | Description                                                                         | Pricing     |
-| -------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------- |
-| [AppScreen](https://appscreen.pro)                 | App Store and Google Play screenshot editor with device frames                      | Free / Paid |
-| [Cleanup.pictures](https://cleanup.pictures)       | AI-powered image object removal tool                                                | Free / Paid |
-| [Ls.graphics](https://ls.graphics)                 | Device mockups and scene creators                                                   | Free / Paid |
-| [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local animated GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
-| [Pexels](https://pexels.com)                       | Free stock photos and videos                                                        | Free        |
-| [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support            | Free        |
-| [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                              | Free / Paid |
-| [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots                       | Free / Paid |
-| [Smartmockups](https://smartmockups.com)           | Browser-based mockup generator                                                      | Free / Paid |
-| [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                             | Free        |
-| [SVGator](https://svgator.com)                     | SVG animation tool without code                                                     | Free / Paid |
-| [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                         | Free        |
+| Tool                                               | Description                                                                | Pricing     |
+| -------------------------------------------------- | -------------------------------------------------------------------------- | ----------- |
+| [AppScreen](https://appscreen.pro)                 | App Store and Google Play screenshot editor with device frames             | Free / Paid |
+| [Cleanup.pictures](https://cleanup.pictures)       | AI-powered image object removal tool                                       | Free / Paid |
+| [Ls.graphics](https://ls.graphics)                 | Device mockups and scene creators                                          | Free / Paid |
+| [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
+| [Pexels](https://pexels.com)                       | Free stock photos and videos                                               | Free        |
+| [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support   | Free        |
+| [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                     | Free / Paid |
+| [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
+| [Smartmockups](https://smartmockups.com)           | Browser-based mockup generator                                             | Free / Paid |
+| [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
+| [SVGator](https://svgator.com)                     | SVG animation tool without code                                            | Free / Paid |
+| [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                | Free        |
 
 ---
 
@@ -284,7 +284,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for gathering insights, running tests, and validating designs.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                            | Description                                                    | Pricing     |
 | ------                                          | -------------                                                  | ---------   |
 | [Dovetail](https://dovetail.com)                | Research repository for analyzing and organizing user insights | Free / Paid |
 | [Hotjar](https://hotjar.com)                    | Heatmaps, session recordings, and feedback surveys             | Free / Paid |
@@ -302,7 +302,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for motion design, micro-interactions, and CSS/SVG animation.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                        | Description                                               | Pricing     |
 | ------                                      | -------------                                             | ---------   |
 | [Animista](https://animista.net)            | CSS animation playground and generator                    | Free        |
 | [CSS Animation](https://cssanimation.rocks) | CSS animation tutorials and references                    | Free        |
@@ -347,7 +347,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for bridging the gap between design and engineering.
 
-| Tool                                               | Description                                                                         | Pricing     |
+| Tool                                         | Description                                               | Pricing     |
 | ------                                       | -------------                                             | ---------   |
 | [Anima](https://animaapp.com)                | Converts Figma designs to production-ready HTML/CSS/React | Free / Paid |
 | [Figma Dev Mode](https://figma.com/dev-mode) | Developer inspection and code view inside Figma           | Paid        |
@@ -361,13 +361,13 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 ### Figma Plugins
 | Plugin                                                                     | Description                                      |
-| -------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------- |
+| -------------------------------------------------------------------------- | ------------------------------------------------ |
 | [Autoflow](https://figma.com/community/plugin/733902567457592893/Autoflow) | Draw user flow arrows between frames             |
 | [Blobs](https://figma.com/community/plugin/739208439270091369)             | Generate organic blob shapes                     |
 | [Content Reel](https://figma.com/community/plugin/731627216655469013)      | Pull in real text, images, and icons for designs |
 | [Contrast](https://figma.com/community/plugin/748533339900865323/Contrast) | WCAG contrast checker within Figma               |
 | [Iconify](https://figma.com/community/plugin/735098390272716381)           | Access 100,000+ icons directly in Figma          |
-| [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                         | Free        |
+| [Unsplash](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma      |
 
 ### Browser Extensions
 | Extension                                                                                           | Description                                  |
