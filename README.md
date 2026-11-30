@@ -64,7 +64,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Core design applications for creating UI/UX work.
 
-| Tool                                               | Description                                                                         | Platform              | Pricing            |
+| Tool                                                      | Description                                                                       | Platform              | Pricing            |
 | ------                                                    | -------------                                                                     | ----------            | ---------          |
 | [Affinity Designer](https://affinity.serif.com/designer/) | Vector and raster design app for UI and illustration work                         | macOS, Windows, iPad  | One-time           |
 | [Canva](https://canva.com)                                | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
@@ -120,7 +120,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Generate, explore, and manage color palettes and tokens.
 
-| Tool                                                         | Description                                                                         | Pricing     |
+| Tool                                                                | Description                                                     | Pricing     |
 | ------                                                              | -------------                                                   | ---------   |
 | [Adobe Color](https://color.adobe.com)                              | Color wheel, palette exploration, and trend library by Adobe    | Free        |
 | [Atmos](https://atmos.style)                                        | Color system builder for design systems and tokens              | Free / Paid |
@@ -141,7 +141,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Font discovery, pairing, and typographic scale tools.
 
-| Tool                                      | Description                                         | Pricing     |
+| Tool                                      | Description                                         | Pricing   |
 | ------                                    | -------------                                       | --------- |
 | [Archetype](https://archetypeapp.com)     | Design system font pairing and type scale tool      | Free      |
 | [Fontjoy](https://fontjoy.com)            | AI-powered font pairing generator                   | Free      |
@@ -226,7 +226,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for building and auditing inclusive, WCAG-compliant designs.
 
-| Tool                                                            | Description                                                                         | Pricing     |
+| Tool                                                            | Description                                                       | Pricing     |
 | ------                                                          | -------------                                                     | ---------   |
 | [A11y Project](https://a11yproject.com)                         | Community-driven accessibility resource and checklist             | Free        |
 | [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
@@ -367,7 +367,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Content Reel](https://figma.com/community/plugin/731627216655469013)      | Pull in real text, images, and icons for designs |
 | [Contrast](https://figma.com/community/plugin/748533339900865323/Contrast) | WCAG contrast checker within Figma               |
 | [Iconify](https://figma.com/community/plugin/735098390272716381)           | Access 100,000+ icons directly in Figma          |
-| [Unsplash](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma      |
+| [Unsplash](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma       |
 
 ### Browser Extensions
 | Extension                                                                                           | Description                                  |
