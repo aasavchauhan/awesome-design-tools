@@ -167,6 +167,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Figma AI](https://figma.com/ai)               | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
 | [Google Stitch](https://stitch.withgoogle.com) | Generates editable UI designs for mobile and web from text prompts and screenshots, with Figma and code export           | Free        |
 | [Imagera](https://imagera.ai)                  | AI studio generating consistent product, character and place visuals across images and short video clips (Character IDs) | Paid        |
+| [Kite](https://kite.new)                       | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
 | [Locofy](https://locofy.ai)                    | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
 | [Magician (Figma)](https://magician.design)    | AI design copilot plugin for Figma                                                                                       | Paid        |
 | [Midjourney](https://midjourney.com)           | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
