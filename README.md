@@ -143,7 +143,6 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 | Tool                                      | Description                                         | Pricing   |
 | ------                                    | -------------                                       | --------- |
-| [Archetype](https://archetypeapp.com)     | Design system font pairing and type scale tool      | Free      |
 | [Fontjoy](https://fontjoy.com)            | AI-powered font pairing generator                   | Free      |
 | [Fontpair](https://fontpair.co)           | Curated Google Font pairings with visual previews   | Free      |
 | [Font Squirrel](https://fontsquirrel.com) | Free commercial-use fonts with webfont generator    | Free      |
@@ -164,12 +163,12 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | Tool                                           | Description                                                                                                              | Pricing     |
 | ------                                         | -------------                                                                                                            | ---------   |
 | [Creatie](https://creatie.ai)                  | AI-native product design tool with generation capabilities                                                               | Free / Paid |
+| [Doodle to Art](https://doodletoart.site)      | Turns hand-drawn sketches into polished AI illustrations                                                                 | Free / Paid |
 | [Figma AI](https://figma.com/ai)               | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
 | [Google Stitch](https://stitch.withgoogle.com) | Generates editable UI designs for mobile and web from text prompts and screenshots, with Figma and code export           | Free        |
 | [Imagera](https://imagera.ai)                  | AI studio generating consistent product, character and place visuals across images and short video clips (Character IDs) | Paid        |
 | [Kite](https://kite.new)                       | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
 | [Locofy](https://locofy.ai)                    | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
-| [Magician (Figma)](https://magician.design)    | AI design copilot plugin for Figma                                                                                       | Paid        |
 | [Midjourney](https://midjourney.com)           | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Remove.bg](https://remove.bg)                 | AI background remover for images                                                                                         | Free / Paid |
 | [Relume](https://relume.io)                    | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
@@ -182,21 +181,22 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Icon sets, illustration libraries, and SVG resources.
 
-| Resource                                    | Description                                              | License          | Pricing     |
-| ----------                                  | -------------                                            | ---------        | ---------   |
-| [Blush](https://blush.design)               | Mix-and-match illustration collections by global artists | Proprietary      | Free / Paid |
-| [Flaticon](https://flaticon.com)            | Large database of icons and illustrations                | Mixed            | Free / Paid |
-| [Heroicons](https://heroicons.com)          | Hand-crafted SVG icons by the Tailwind team              | MIT              | Free        |
-| [Humaaans](https://humaaans.com)            | Mix-and-match people illustration library                | Creative Commons | Free        |
-| [Iconify](https://iconify.design)           | Unified icon framework with 150k+ icons from 100+ sets   | Mixed            | Free        |
-| [Lucide](https://lucide.dev)                | Community fork of Feather Icons, consistently maintained | ISC              | Free        |
-| [Noun Project](https://thenounproject.com)  | Vast collection of icons from a global creator community | Mixed            | Free / Paid |
-| [Phosphor Icons](https://phosphoricons.com) | Flexible icon family with 6 weights, 1,000+ icons        | MIT              | Free        |
-| [Storyset](https://storyset.com)            | Customizable illustrations with animation support        | Proprietary      | Free / Paid |
-| [Streamline](https://streamlinehq.com)      | Icon, illustration, and emoji library                    | Proprietary      | Paid        |
-| [SVG Repo](https://svgrepo.com)             | Large collection of free SVG vectors and icons           | Mixed            | Free        |
-| [Tabler Icons](https://tabler-icons.io)     | 4,200+ free SVG outline icons                            | MIT              | Free        |
-| [Undraw](https://undraw.co)                 | Open-source, customizable SVG illustrations              | MIT              | Free        |
+| Resource                                    | Description                                                                              | License          | Pricing     |
+| ----------                                  | -------------                                                                            | ---------        | ---------   |
+| [Blush](https://blush.design)               | Mix-and-match illustration collections by global artists                                 | Proprietary      | Free / Paid |
+| [Flaticon](https://flaticon.com)            | Large database of icons and illustrations                                                | Mixed            | Free / Paid |
+| [Heroicons](https://heroicons.com)          | Hand-crafted SVG icons by the Tailwind team                                              | MIT              | Free        |
+| [Humaaans](https://humaaans.com)            | Mix-and-match people illustration library                                                | Creative Commons | Free        |
+| [Iconify](https://iconify.design)           | Unified icon framework with 150k+ icons from 100+ sets                                   | Mixed            | Free        |
+| [Lucide](https://lucide.dev)                | Community fork of Feather Icons, consistently maintained                                 | ISC              | Free        |
+| [Noun Project](https://thenounproject.com)  | Vast collection of icons from a global creator community                                 | Mixed            | Free / Paid |
+| [Phosphor Icons](https://phosphoricons.com) | Flexible icon family with 6 weights, 1,000+ icons                                        | MIT              | Free        |
+| [Storyset](https://storyset.com)            | Customizable illustrations with animation support                                        | Proprietary      | Free / Paid |
+| [Streamline](https://streamlinehq.com)      | Icon, illustration, and emoji library                                                    | Proprietary      | Paid        |
+| [SVG Repo](https://svgrepo.com)             | Large collection of free SVG vectors and icons                                           | Mixed            | Free        |
+| [SVGicons](https://svgicons.com)            | Searchable directory of 320,000+ icons from 227 open-source icon sets, with license info | Mixed            | Free        |
+| [Tabler Icons](https://tabler-icons.io)     | 4,200+ free SVG outline icons                                                            | MIT              | Free        |
+| [Undraw](https://undraw.co)                 | Open-source, customizable SVG illustrations                                              | MIT              | Free        |
 
 ---
 
@@ -214,10 +214,10 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Dribbble](https://dribbble.com)                   | Design community for sharing work and portfolios                                                         | Free / Paid |
 | [Godly](https://godly.website)                     | Curated web design inspiration gallery                                                                   | Free        |
 | [Land-book](https://land-book.com)                 | Curated landing page design gallery                                                                      | Free        |
+| [Linger](https://withlinger.com)                   | Local-first reference library for macOS with offline OCR and Figma export                                | One-time    |
 | [Mobbin](https://mobbin.com)                       | Real mobile and web UI screenshot library, searchable                                                    | Free / Paid |
 | [Muzli](https://muz.li)                            | Design news and inspiration aggregator                                                                   | Free        |
 | [Page Flows](https://pageflows.com)                | User flow recordings for onboarding and feature design                                                   | Paid        |
-| [Screenlane](https://screenlane.com)               | Web and mobile UI design inspiration newsletter                                                          | Free / Paid |
 | [Siteinspire](https://siteinspire.com)             | Curated web design showcase                                                                              | Free        |
 | [UI Sources](https://uisources.com)                | Real product UI patterns and components                                                                  | Free / Paid |
 
@@ -336,7 +336,6 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 ### Courses
 - [Designership](https://thedesignership.com) - Comprehensive Figma and UI/UX courses.
 - [Shift Nudge](https://shiftnudge.com) - Interface design course by Matt D. Smith.
-- [UI.dev](https://ui.dev) - Frontend and design engineering courses.
 
 ### Blogs & Newsletters
 - [Sidebar.io](https://sidebar.io) - Daily 5-link design newsletter.
