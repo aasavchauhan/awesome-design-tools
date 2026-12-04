@@ -170,6 +170,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Kite](https://kite.new)                       | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
 | [Locofy](https://locofy.ai)                    | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
 | [Midjourney](https://midjourney.com)           | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
+| [QuestStudio](https://queststudio.io/) | Generates reference-guided images and video for creative projects | Paid |
 | [Remove.bg](https://remove.bg)                 | AI background remover for images                                                                                         | Free / Paid |
 | [Relume](https://relume.io)                    | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
 | [Uizard](https://uizard.ai)                    | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
