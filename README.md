@@ -268,7 +268,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | -------------------------------------------------- | -------------------------------------------------------------------------- | ----------- |
 | [AppScreen](https://appscreen.pro)                 | App Store and Google Play screenshot editor with device frames             | Free / Paid |
 | [Cleanup.pictures](https://cleanup.pictures)       | AI-powered image object removal tool                                       | Free / Paid |
-| [Facebook Ads Mockup Generator](https://digitalscholar.in/facebook-ads-mockup-generator/) | Previews single-image Facebook ad layouts and exports a PNG | Free |
+| [Facebook Ads Mockup Generator][facebook-mockup]   | Previews single-image Facebook ad layouts and exports a PNG                | Free        |
 | [Ls.graphics](https://ls.graphics)                 | Device mockups and scene creators                                          | Free / Paid |
 | [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
 | [Pexels](https://pexels.com)                       | Free stock photos and videos                                               | Free        |
@@ -421,3 +421,5 @@ If this list helped you, please consider giving it a ⭐
 Made with ❤️ by the design community · [CC0 1.0 License](LICENSE)
 
 </div>
+
+[facebook-mockup]: https://digitalscholar.in/facebook-ads-mockup-generator/
