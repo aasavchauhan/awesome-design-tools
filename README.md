@@ -165,6 +165,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Creatie](https://creatie.ai)                  | AI-native product design tool with generation capabilities                                                               | Free / Paid |
 | [Doodle to Art](https://doodletoart.site)      | Turns hand-drawn sketches into polished AI illustrations                                                                 | Free / Paid |
 | [Figma AI](https://figma.com/ai)               | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
+| [FrameSprite](https://www.framesprite.com/)    | AI sprite and animation studio with free browser sprite sheet slicer, packer, and tilemap editor                        | Free / Paid |
 | [Google Stitch](https://stitch.withgoogle.com) | Generates editable UI designs for mobile and web from text prompts and screenshots, with Figma and code export           | Free        |
 | [Imagera](https://imagera.ai)                  | AI studio generating consistent product, character and place visuals across images and short video clips (Character IDs) | Paid        |
 | [Kite](https://kite.new)                       | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
