@@ -64,17 +64,17 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Core design applications for creating UI/UX work.
 
-| Tool                                                      | Description                                                                       | Platform              | Pricing            |
-| ------                                                    | -------------                                                                     | ----------            | ---------          |
-| [Affinity Designer](https://affinity.serif.com/designer/) | Vector and raster design app for UI and illustration work                         | macOS, Windows, iPad  | One-time           |
-| [Canva](https://canva.com)                                | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
-| [Figma](https://figma.com)                                | Collaborative design tool with real-time multiplayer, components, and auto-layout | Web, Desktop          | Free / Paid        |
-| [Framer](https://framer.com)                              | Design tool that bridges design and production code                               | Web                   | Free / Paid        |
-| [Lunacy](https://icons8.com/lunacy)                       | Free design tool compatible with Sketch files and built-in assets                 | Windows, macOS, Linux | Free               |
-| [Origami Studio](https://origami.design)                  | Interaction prototyping tool by Meta for complex animations                       | macOS                 | Free               |
-| [Penpot](https://penpot.app)                              | Open-source design tool built with web standards; self-hostable                   | Web                   | Free / Self-hosted |
-| [Pixso](https://pixso.net)                                | Collaborative design tool with community templates                                | Web                   | Free / Paid        |
-| [Sketch](https://sketch.com)                              | Mac-native vector design tool with a mature plugin ecosystem                      | macOS                 | Paid               |
+| Tool                                                            | Description                                                                       | Platform              | Pricing            |
+| ------                                                          | -------------                                                                     | ----------            | ---------          |
+| [Affinity](https://www.affinity.studio/graphic-design-software) | All-in-one vector, raster and layout design app                                   | macOS, Windows, iPad  | Free / Paid        |
+| [Canva](https://canva.com)                                      | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
+| [Figma](https://figma.com)                                      | Collaborative design tool with real-time multiplayer, components, and auto-layout | Web, Desktop          | Free / Paid        |
+| [Framer](https://framer.com)                                    | Design tool that bridges design and production code                               | Web                   | Free / Paid        |
+| [Lunacy](https://icons8.com/lunacy)                             | Free design tool compatible with Sketch files and built-in assets                 | Windows, macOS, Linux | Free               |
+| [Origami Studio](https://origami.design)                        | Interaction prototyping tool by Meta for complex animations                       | macOS                 | Free               |
+| [Penpot](https://penpot.app)                                    | Open-source design tool built with web standards; self-hostable                   | Web                   | Free / Self-hosted |
+| [Pixso](https://pixso.net)                                      | Collaborative design tool with community templates                                | Web                   | Free / Paid        |
+| [Sketch](https://sketch.com)                                    | Mac-native vector design tool with a mature plugin ecosystem                      | macOS                 | Paid               |
 
 ---
 
@@ -120,20 +120,20 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Generate, explore, and manage color palettes and tokens.
 
-| Tool                                                                | Description                                                     | Pricing     |
-| ------                                                              | -------------                                                   | ---------   |
-| [Adobe Color](https://color.adobe.com)                              | Color wheel, palette exploration, and trend library by Adobe    | Free        |
-| [Atmos](https://atmos.style)                                        | Color system builder for design systems and tokens              | Free / Paid |
-| [Colorhunt](https://colorhunt.co)                                   | Curated color palette library with community voting             | Free        |
-| [Coolors](https://coolors.co)                                       | Color scheme generator with export options                      | Free / Paid |
-| [Happy Hues](https://happyhues.co)                                  | Curated color palettes demonstrated on real page layouts        | Free        |
-| [Huemint](https://huemint.com)                                      | AI color palette generator for brands, websites, and graphics   | Free        |
-| [Khroma](https://khroma.co)                                         | AI-powered color tool that learns your color preferences        | Free        |
-| [Leonardo](https://leonardocolor.io)                                | Open-source color system generator with contrast-aware palettes | Free        |
-| [Paletton](https://paletton.com)                                    | Color scheme designer based on color theory rules               | Free        |
-| [Poline](https://meodai.github.io/poline)                           | Color palette generator using point-on-line math                | Free        |
-| [Realtime Colors](https://realtimecolors.com)                       | Visualize color palettes on real UI in real-time                | Free        |
-| [Tailwind Palette](https://tailwindcss.com/docs/customizing-colors) | Tailwind's default curated color palette for reference          | Free        |
+| Tool                                                    | Description                                                     | Pricing     |
+| ------                                                  | -------------                                                   | ---------   |
+| [Adobe Color](https://color.adobe.com)                  | Color wheel, palette exploration, and trend library by Adobe    | Free        |
+| [Atmos](https://atmos.style)                            | Color system builder for design systems and tokens              | Free / Paid |
+| [Colorhunt](https://colorhunt.co)                       | Curated color palette library with community voting             | Free        |
+| [Coolors](https://coolors.co)                           | Color scheme generator with export options                      | Free / Paid |
+| [Happy Hues](https://happyhues.co)                      | Curated color palettes demonstrated on real page layouts        | Free        |
+| [Huemint](https://huemint.com)                          | AI color palette generator for brands, websites, and graphics   | Free        |
+| [Khroma](https://khroma.co)                             | AI-powered color tool that learns your color preferences        | Free        |
+| [Leonardo](https://leonardocolor.io)                    | Open-source color system generator with contrast-aware palettes | Free        |
+| [Paletton](https://paletton.com)                        | Color scheme designer based on color theory rules               | Free        |
+| [Poline](https://meodai.github.io/poline)               | Color palette generator using point-on-line math                | Free        |
+| [Realtime Colors](https://realtimecolors.com)           | Visualize color palettes on real UI in real-time                | Free        |
+| [Tailwind Palette](https://tailwindcss.com/docs/colors) | Tailwind's default curated color palette for reference          | Free        |
 
 ---
 
@@ -160,20 +160,20 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > AI tools that enhance, automate, or assist the design process.
 
-| Tool                                           | Description                                                                                                              | Pricing     |
-| ------                                         | -------------                                                                                                            | ---------   |
-| [Creatie](https://creatie.ai)                  | AI-native product design tool with generation capabilities                                                               | Free / Paid |
-| [Doodle to Art](https://doodletoart.site)      | Turns hand-drawn sketches into polished AI illustrations                                                                 | Free / Paid |
-| [Figma AI](https://figma.com/ai)               | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
-| [Google Stitch](https://stitch.withgoogle.com) | Generates editable UI designs for mobile and web from text prompts and screenshots, with Figma and code export           | Free        |
-| [Imagera](https://imagera.ai)                  | AI studio generating consistent product, character and place visuals across images and short video clips (Character IDs) | Paid        |
-| [Kite](https://kite.new)                       | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
-| [Locofy](https://locofy.ai)                    | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
-| [Midjourney](https://midjourney.com)           | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
-| [Remove.bg](https://remove.bg)                 | AI background remover for images                                                                                         | Free / Paid |
-| [Relume](https://relume.io)                    | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
-| [Uizard](https://uizard.ai)                    | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
-| [v0](https://v0.dev)                           | Generates React UI components and interfaces from text prompts                                                           | Free / Paid |
+| Tool                                        | Description                                                                                                              | Pricing     |
+| ------                                      | -------------                                                                                                            | ---------   |
+| [Creatie](https://creatie.ai)               | AI-native product design tool with generation capabilities                                                               | Free / Paid |
+| [Doodle to Art](https://doodletoart.site)   | Turns hand-drawn sketches into polished AI illustrations                                                                 | Free / Paid |
+| [Figma AI](https://figma.com/ai)            | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
+| [Google Stitch](https://stitch.google.com/) | Generates editable UI designs for mobile and web from text prompts and screenshots, with Figma and code export           | Free        |
+| [Imagera](https://imagera.ai)               | AI studio generating consistent product, character and place visuals across images and short video clips (Character IDs) | Paid        |
+| [Kite](https://kite.new)                    | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
+| [Locofy](https://locofy.ai)                 | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
+| [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
+| [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
+| [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
+| [Uizard](https://uizard.ai)                 | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
+| [v0](https://v0.app/)                       | Generates React UI components and interfaces from text prompts                                                           | Free / Paid |
 
 ---
 
@@ -195,7 +195,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Streamline](https://streamlinehq.com)      | Icon, illustration, and emoji library                                                    | Proprietary      | Paid        |
 | [SVG Repo](https://svgrepo.com)             | Large collection of free SVG vectors and icons                                           | Mixed            | Free        |
 | [SVGicons](https://svgicons.com)            | Searchable directory of 320,000+ icons from 227 open-source icon sets, with license info | Mixed            | Free        |
-| [Tabler Icons](https://tabler-icons.io)     | 4,200+ free SVG outline icons                                                            | MIT              | Free        |
+| [Tabler Icons](https://tabler.io/icons)     | 6,900+ free SVG outline icons                                                            | MIT              | Free        |
 | [Undraw](https://undraw.co)                 | Open-source, customizable SVG illustrations                                              | MIT              | Free        |
 
 ---
@@ -212,14 +212,14 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Dark Mode Design](https://www.darkmodedesign.com) | Showcase of dark mode website designs                                                                    | Free        |
 | [Design Details](https://designdetails.io/)        | Real website design library with full-page captures, motion recordings, typography, and color breakdowns | Free        |
 | [Dribbble](https://dribbble.com)                   | Design community for sharing work and portfolios                                                         | Free / Paid |
-| [Godly](https://godly.website)                     | Curated web design inspiration gallery                                                                   | Free        |
 | [Land-book](https://land-book.com)                 | Curated landing page design gallery                                                                      | Free        |
 | [Linger](https://withlinger.com)                   | Local-first reference library for macOS with offline OCR and Figma export                                | One-time    |
 | [Mobbin](https://mobbin.com)                       | Real mobile and web UI screenshot library, searchable                                                    | Free / Paid |
 | [Muzli](https://muz.li)                            | Design news and inspiration aggregator                                                                   | Free        |
 | [Page Flows](https://pageflows.com)                | User flow recordings for onboarding and feature design                                                   | Paid        |
+| [Recent](https://recent.design/)                   | Curated web design inspiration gallery                                                                   | Free        |
+| [ScreensDesign](https://screensdesign.com/)        | App design library and AI screen generator — real product UI patterns and components                     | Free / Paid |
 | [Siteinspire](https://siteinspire.com)             | Curated web design showcase                                                                              | Free        |
-| [UI Sources](https://uisources.com)                | Real product UI patterns and components                                                                  | Free / Paid |
 
 ---
 
@@ -275,7 +275,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support   | Free        |
 | [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                     | Free / Paid |
 | [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
-| [Smartmockups](https://smartmockups.com)           | Browser-based mockup generator                                             | Free / Paid |
+| [Smartmockups](https://www.canva.com/mockups/)     | Browser-based mockup generator, now Canva Mockups                          | Free / Paid |
 | [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
 | [SVGator](https://svgator.com)                     | SVG animation tool without code                                            | Free / Paid |
 | [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                | Free        |
@@ -286,18 +286,18 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Tools for gathering insights, running tests, and validating designs.
 
-| Tool                                            | Description                                                    | Pricing     |
-| ------                                          | -------------                                                  | ---------   |
-| [Dovetail](https://dovetail.com)                | Research repository for analyzing and organizing user insights | Free / Paid |
-| [Hotjar](https://hotjar.com)                    | Heatmaps, session recordings, and feedback surveys             | Free / Paid |
-| [Lookback](https://lookback.com)                | Live and recorded user interview sessions                      | Paid        |
-| [Maze](https://maze.co)                         | Rapid usability testing platform                               | Free / Paid |
-| [Optimal Workshop](https://optimalworkshop.com) | Card sorting, tree testing, and first-click testing            | Paid        |
-| [QuestionPunk](https://www.questionpunk.com)    | Surveys and AI interviews that ask follow-ups by voice or text | Free / Paid |
-| [Sprig](https://sprig.com)                      | In-product user research and feedback collection               | Free / Paid |
-| [Typeform](https://typeform.com)                | Conversational forms for user research surveys                 | Free / Paid |
-| [Useberry](https://useberry.com)                | User testing with task flows, click maps, and surveys          | Free / Paid |
-| [UserTesting](https://usertesting.com)          | On-demand human insights platform                              | Paid        |
+| Tool                                            | Description                                                                    | Pricing     |
+| ------                                          | -------------                                                                  | ---------   |
+| [Dovetail](https://dovetail.com)                | Research repository for analyzing and organizing user insights                 | Free / Paid |
+| [Hotjar](https://contentsquare.com/hotjar/)     | Heatmaps, session recordings, and feedback surveys (now part of Contentsquare) | Free / Paid |
+| [Lookback](https://lookback.com)                | Live and recorded user interview sessions                                      | Paid        |
+| [Maze](https://maze.co)                         | Rapid usability testing platform                                               | Free / Paid |
+| [Optimal Workshop](https://optimalworkshop.com) | Card sorting, tree testing, and first-click testing                            | Paid        |
+| [QuestionPunk](https://www.questionpunk.com)    | Surveys and AI interviews that ask follow-ups by voice or text                 | Free / Paid |
+| [Sprig](https://sprig.com)                      | In-product user research and feedback collection                               | Free / Paid |
+| [Typeform](https://typeform.com)                | Conversational forms for user research surveys                                 | Free / Paid |
+| [Useberry](https://useberry.com)                | User testing with task flows, click maps, and surveys                          | Free / Paid |
+| [UserTesting](https://usertesting.com)          | On-demand human insights platform                                              | Paid        |
 
 ---
 
@@ -332,7 +332,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 ### Books
 - [Refactoring UI](https://refactoringui.com) - Practical UI design tactics by the Tailwind creators.
-- [The Design of Everyday Things](https://jnd.org/the-design-of-everyday-things-revised-and-expanded-edition/) - Don Norman.
+- [The Design of Everyday Things](https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/) - Don Norman.
 
 ### Courses
 - [Designership](https://thedesignership.com) - Comprehensive Figma and UI/UX courses.
@@ -372,11 +372,11 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Unsplash](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma       |
 
 ### Browser Extensions
-| Extension                                                                                           | Description                                  |
-| -----------                                                                                         | -------------                                |
-| [ColorZilla](https://colorzilla.com)                                                                | Advanced color picker and gradient generator |
-| [Dimensions](https://chrome.google.com/webstore/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        |
-| [WhatFont](https://www.chengyinliu.com/whatfont.html)                                               | Identify fonts on any webpage                |
+| Extension                                                                                          | Description                                  |
+| -----------                                                                                        | -------------                                |
+| [ColorZilla](https://colorzilla.com)                                                               | Advanced color picker and gradient generator |
+| [Dimensions](https://chromewebstore.google.com/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        |
+| [WhatFont](https://getwhatfont.com/)                                                               | Identify fonts on any webpage                |
 
 ---
 
