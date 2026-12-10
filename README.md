@@ -310,6 +310,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Animista](https://animista.net)            | CSS animation playground and generator                    | Free        |
 | [CSS Animation](https://cssanimation.rocks) | CSS animation tutorials and references                    | Free        |
 | [GSAP](https://gsap.com)                    | High-performance JavaScript animation library for the web | Free / Paid |
+| [iArt](https://www.iart.ai)                 | Creates motion graphics videos from text prompts, refined through chat edits | Free / Paid |
 | [Jitter](https://jitter.video)              | Motion design tool for UI animations and social content   | Free / Paid |
 | [LottieFiles](https://lottiefiles.com)      | Lightweight JSON-based animation format and marketplace   | Free / Paid |
 | [Motion One](https://motion.dev)            | Modern animation library for the web                      | Free        |
