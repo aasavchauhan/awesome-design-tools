@@ -171,7 +171,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Locofy](https://locofy.ai)                 | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
-| [Remove Background (500Toolbox)](https://www.500toolbox.com/tools/image/remove-background) | AI background remover with on-device cutout; a reduced copy may be sent for a server comparison | Free |
+| [500Toolbox](https://www.500toolbox.com/)   | AI background remover with on-device cutout; a reduced copy may be sent for a server comparison                           | Free        |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
 | [Uizard](https://uizard.ai)                 | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
 | [v0](https://v0.app/)                       | Generates React UI components and interfaces from text prompts                                                           | Free / Paid |
