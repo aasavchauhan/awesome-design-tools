@@ -251,7 +251,6 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | Resource                                        | Description                                                     | Pricing     |
 | ----------                                      | -------------                                                   | ---------   |
 | [Knapsack](https://knapsack.cloud)              | Design system platform with token management                    | Paid        |
-| [Specify](https://specifyapp.com)               | Design data platform for syncing tokens across tools            | Free / Paid |
 | [Storybook](https://storybook.js.org)           | Tool for building UI components in isolation with documentation | Free        |
 | [Style Dictionary](https://styledictionary.com) | Build system for exporting design tokens to any platform        | Free        |
 | [Supernova](https://supernova.io)               | Design system management: tokens, docs, and code export         | Paid        |
