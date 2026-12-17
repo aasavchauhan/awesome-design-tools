@@ -172,6 +172,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
+| [SpokesX](https://www.spokesx.com)          | AI spokesperson video and companion image workspace with reusable character actors and 9:16 safe-zone framing            | Paid        |
 | [Uizard](https://uizard.ai)                 | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
 | [v0](https://v0.app/)                       | Generates React UI components and interfaces from text prompts                                                           | Free / Paid |
 
