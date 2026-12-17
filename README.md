@@ -169,6 +169,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Imagera](https://imagera.ai)               | AI studio generating consistent product, character and place visuals across images and short video clips (Character IDs) | Paid        |
 | [Kite](https://kite.new)                    | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
 | [Locofy](https://locofy.ai)                 | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
+| [Magic Hour](https://magichour.ai)          | Browser-based AI video, image, and audio creation and editing platform for creators and teams                            | Free / Paid |
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
