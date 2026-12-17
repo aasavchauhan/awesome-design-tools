@@ -120,20 +120,21 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 > Generate, explore, and manage color palettes and tokens.
 
-| Tool                                                    | Description                                                     | Pricing     |
-| ------                                                  | -------------                                                   | ---------   |
-| [Adobe Color](https://color.adobe.com)                  | Color wheel, palette exploration, and trend library by Adobe    | Free        |
-| [Atmos](https://atmos.style)                            | Color system builder for design systems and tokens              | Free / Paid |
-| [Colorhunt](https://colorhunt.co)                       | Curated color palette library with community voting             | Free        |
-| [Coolors](https://coolors.co)                           | Color scheme generator with export options                      | Free / Paid |
-| [Happy Hues](https://happyhues.co)                      | Curated color palettes demonstrated on real page layouts        | Free        |
-| [Huemint](https://huemint.com)                          | AI color palette generator for brands, websites, and graphics   | Free        |
-| [Khroma](https://khroma.co)                             | AI-powered color tool that learns your color preferences        | Free        |
-| [Leonardo](https://leonardocolor.io)                    | Open-source color system generator with contrast-aware palettes | Free        |
-| [Paletton](https://paletton.com)                        | Color scheme designer based on color theory rules               | Free        |
-| [Poline](https://meodai.github.io/poline)               | Color palette generator using point-on-line math                | Free        |
-| [Realtime Colors](https://realtimecolors.com)           | Visualize color palettes on real UI in real-time                | Free        |
-| [Tailwind Palette](https://tailwindcss.com/docs/colors) | Tailwind's default curated color palette for reference          | Free        |
+| Tool                                                          | Description                                                     | Pricing     |
+| ------                                                        | -------------                                                   | ---------   |
+| [Adobe Color](https://color.adobe.com)                        | Color wheel, palette exploration, and trend library by Adobe    | Free        |
+| [Atmos](https://atmos.style)                                  | Color system builder for design systems and tokens              | Free / Paid |
+| [Colorhunt](https://colorhunt.co)                             | Curated color palette library with community voting             | Free        |
+| [Coolors](https://coolors.co)                                 | Color scheme generator with export options                      | Free / Paid |
+| [Free Color Picker](https://free-color-picker.web-free.site/) | HEX, RGB, HSL and OKLCH color converter running in the browser  | Free        |
+| [Happy Hues](https://happyhues.co)                            | Curated color palettes demonstrated on real page layouts        | Free        |
+| [Huemint](https://huemint.com)                                | AI color palette generator for brands, websites, and graphics   | Free        |
+| [Khroma](https://khroma.co)                                   | AI-powered color tool that learns your color preferences        | Free        |
+| [Leonardo](https://leonardocolor.io)                          | Open-source color system generator with contrast-aware palettes | Free        |
+| [Paletton](https://paletton.com)                              | Color scheme designer based on color theory rules               | Free        |
+| [Poline](https://meodai.github.io/poline)                     | Color palette generator using point-on-line math                | Free        |
+| [Realtime Colors](https://realtimecolors.com)                 | Visualize color palettes on real UI in real-time                | Free        |
+| [Tailwind Palette](https://tailwindcss.com/docs/colors)       | Tailwind's default curated color palette for reference          | Free        |
 
 ---
 
