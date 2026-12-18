@@ -276,6 +276,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                     | Free / Paid |
 | [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
 | [Smartmockups](https://www.canva.com/mockups/)     | Browser-based mockup generator, now Canva Mockups                          | Free / Paid |
+| [SnapShrink](https://snapshrink-tools.pages.dev)   | Browser-only tools: resize, compress, convert, crop, passport photos       | Free        |
 | [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
 | [SVGator](https://svgator.com)                     | SVG animation tool without code                                            | Free / Paid |
 | [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                | Free        |
