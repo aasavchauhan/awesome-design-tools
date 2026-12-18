@@ -279,6 +279,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Smartmockups](https://www.canva.com/mockups/)     | Browser-based mockup generator, now Canva Mockups                          | Free / Paid |
 | [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
 | [SVGator](https://svgator.com)                     | SVG animation tool without code                                            | Free / Paid |
+| [ThumbsPhoto](https://thumbsphoto.com)             | Browser photo tools: background remover, resize, compress, crop, convert   | Free        |
 | [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                | Free        |
 
 ---
