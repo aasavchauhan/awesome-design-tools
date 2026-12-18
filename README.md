@@ -172,6 +172,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Locofy](https://locofy.ai)                 | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
 | [Magic Hour](https://magichour.ai)          | Browser-based AI video, image, and audio creation and editing platform for creators and teams                            | Free / Paid |
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
+| [QuestStudio](https://queststudio.io/)      | Generates reference-guided images and video for creative projects                                                        | Free / Paid |
 | [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
 | [Uizard](https://uizard.ai)                 | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
