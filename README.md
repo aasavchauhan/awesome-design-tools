@@ -163,6 +163,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 
 | Tool                                        | Description                                                                                                              | Pricing     |
 | ------                                      | -------------                                                                                                            | ---------   |
+| [Ace Data Cloud Studio](https://studio.acedata.cloud/) | Turns reference product photos into editable visuals for product mockups and campaign assets | Paid |
 | [Creatie](https://creatie.ai)               | AI-native product design tool with generation capabilities                                                               | Free / Paid |
 | [Doodle to Art](https://doodletoart.site)   | Turns hand-drawn sketches into polished AI illustrations                                                                 | Free / Paid |
 | [Figma AI](https://figma.com/ai)            | AI features inside Figma for naming, generation, and text assistance (availability varies by plan)                       | Free / Paid |
