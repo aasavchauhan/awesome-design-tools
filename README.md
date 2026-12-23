@@ -171,6 +171,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Kite](https://kite.new)                    | Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over MCP                                      | Free / Paid |
 | [Locofy](https://locofy.ai)                 | Converts Figma designs to production-ready frontend code                                                                 | Free / Paid |
 | [Magic Hour](https://magichour.ai)          | Browser-based AI video, image, and audio creation and editing platform for creators and teams                            | Free / Paid |
+| [MartLLM](https://martllm.com)              | Reads a product page into structured JSON, then product visuals                                                          | Paid        |
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
 | [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
