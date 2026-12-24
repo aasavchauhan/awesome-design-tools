@@ -15,6 +15,7 @@ If this list helps you, please star the repo and share it with your team.
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
 ![Last Updated](https://img.shields.io/github/last-commit/aasavchauhan/awesome-design-tools?style=flat-square)
 ![Contributors](https://img.shields.io/github/contributors/aasavchauhan/awesome-design-tools?style=flat-square)
+![Total PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Drepo%3Aaasavchauhan%2Fawesome-design-tools%2Btype%3Apr&query=%24.total_count&label=total%20PRs&style=flat-square)
 
 </div>
 
