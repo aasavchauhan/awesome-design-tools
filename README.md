@@ -272,6 +272,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Cleanup.pictures](https://cleanup.pictures)       | AI-powered image object removal tool                                       | Free / Paid |
 | [Formatide](https://formatide.com/)                | Stack screenshots and arrange photos in adjustable collage grids.          | Free        |
 | [Ls.graphics](https://ls.graphics)                 | Device mockups and scene creators                                          | Free / Paid |
+| [MuseTool](https://musetool.online) | 1,092 free browser tools, including image resizing, compression, conversion, and editing utilities, no signup | Free |
 | [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
 | [Pexels](https://pexels.com)                       | Free stock photos and videos                                               | Free        |
 | [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support   | Free        |
