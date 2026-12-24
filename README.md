@@ -154,6 +154,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Type Scale](https://typescale.com)       | Visual type scale calculator with CSS output        | Free      |
 | [Typ.io](https://typ.io)                  | Font inspiration from real websites                 | Free      |
 | [Variable Fonts](https://v-fonts.com)     | Directory of variable fonts with live axes previews | Free      |
+| [Free Bubble Letters](https://freebubbleletters.org/) | Printable bubble letters, numbers 1-100, and layered SVG/PNG/PDF generator | Web | Free |
 
 ---
 
