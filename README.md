@@ -424,6 +424,6 @@ All tools in this list are vetted against these criteria:
 
 If this list helped you, please consider giving it a ⭐
 
-Made with ❤️ by the design community · [CC0 1.0 License](LICENSE)
+Made with ❤️ by the design community
 
 </div>
