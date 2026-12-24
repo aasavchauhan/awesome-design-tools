@@ -14,7 +14,6 @@ If this list helps you, please star the repo and share it with your team.
 ![GitHub Forks](https://img.shields.io/github/forks/aasavchauhan/awesome-design-tools?style=flat-square&color=blue)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
 ![Last Updated](https://img.shields.io/github/last-commit/aasavchauhan/awesome-design-tools?style=flat-square)
-![Closed PRs](https://img.shields.io/github/issues-pr-closed/aasavchauhan/awesome-design-tools?style=flat-square)
 ![Contributors](https://img.shields.io/github/contributors/aasavchauhan/awesome-design-tools?style=flat-square)
 
 </div>
