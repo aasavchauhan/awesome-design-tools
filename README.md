@@ -220,6 +220,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Muzli](https://muz.li)                            | Design news and inspiration aggregator                                                                   | Free        |
 | [Page Flows](https://pageflows.com)                | User flow recordings for onboarding and feature design                                                   | Paid        |
 | [Recent](https://recent.design/)                   | Curated web design inspiration gallery                                                                   | Free        |
+| [Refto Explore](https://refto.one/explore)         | Curated website screenshots, browsable by category, style, and page section                              | Free        |
 | [ScreensDesign](https://screensdesign.com/)        | App design library and AI screen generator — real product UI patterns and components                     | Free / Paid |
 | [Siteinspire](https://siteinspire.com)             | Curated web design showcase                                                                              | Free        |
 
