@@ -274,6 +274,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Offline GIF Editor](https://offlinegifeditor.com) | Browser-local GIF editor, optimizer, and frame-level studio (zero uploads) | Free        |
 | [Pexels](https://pexels.com)                       | Free stock photos and videos                                               | Free        |
 | [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support   | Free        |
+| [PixelArtHive](https://pixelarthive.com/)        | Browser-local image-to-pixel-art converter and pixel art upscaler          | Free        |
 | [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                     | Free / Paid |
 | [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
 | [Smartmockups](https://www.canva.com/mockups/)     | Browser-based mockup generator, now Canva Mockups                          | Free / Paid |
