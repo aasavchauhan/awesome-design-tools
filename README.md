@@ -317,7 +317,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [GSAP](https://gsap.com)                    | High-performance JavaScript animation library for the web | Free / Paid |
 | [Jitter](https://jitter.video)              | Motion design tool for UI animations and social content   | Free / Paid |
 | [LottieFiles](https://lottiefiles.com)      | Lightweight JSON-based animation format and marketplace   | Free / Paid |
-| [Motion](https://motion.dev)                 | Modern animation library for the web                      | Free        |
+| [Motion](https://motion.dev)                | Modern animation library for the web                      | Free        |
 | [Rive](https://rive.app)                    | Real-time interactive animation tool for apps and games   | Free / Paid |
 | [Spline](https://spline.design)             | 3D design tool for web with real-time collaboration       | Free / Paid |
 
