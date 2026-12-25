@@ -71,6 +71,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Canva](https://canva.com)                                      | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
 | [Figma](https://figma.com)                                      | Collaborative design tool with real-time multiplayer, components, and auto-layout | Web, Desktop          | Free / Paid        |
 | [Framer](https://framer.com)                                    | Design tool that bridges design and production code                               | Web                   | Free / Paid        |
+| [Google Stitch](https://stitch.withgoogle.com)                  | AI tool that generates UI designs from text prompts, with code export             | Web                   | Free               |
 | [Lunacy](https://icons8.com/lunacy)                             | Free design tool compatible with Sketch files and built-in assets                 | Windows, macOS, Linux | Free               |
 | [Origami Studio](https://origami.design)                        | Interaction prototyping tool by Meta for complex animations                       | macOS                 | Free               |
 | [Penpot](https://penpot.app)                                    | Open-source design tool built with web standards; self-hostable                   | Web                   | Free / Self-hosted |
