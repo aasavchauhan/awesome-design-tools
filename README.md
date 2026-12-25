@@ -378,11 +378,11 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Unsplash (Figma Plugin)](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma       | Free        |
 
 ### Browser Extensions
-| Extension                                                                                          | Description                                  | Pricing     |
-| -----------                                                                                        | -------------                                | ---------   |
-| [ColorZilla](https://colorzilla.com)                                                               | Advanced color picker and gradient generator | Free        |
-| [Dimensions](https://chromewebstore.google.com/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        | Free        |
-| [WhatFont](https://getwhatfont.com/)                                                               | Identify fonts on any webpage                | Free        |
+| Extension                                                                                          | Description                                  | Pricing |
+| -----------                                                                                        | -------------                                | ------- |
+| [ColorZilla](https://colorzilla.com)                                                               | Advanced color picker and gradient generator | Free    |
+| [Dimensions](https://chromewebstore.google.com/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        | Free    |
+| [WhatFont](https://getwhatfont.com/)                                                               | Identify fonts on any webpage                | Free    |
 
 ---
 
