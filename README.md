@@ -23,7 +23,7 @@ If this list helps you, please star the repo and share it with your team.
 
 ## Contents
 
-- [🆓 Free & Open-Source Quick Guide](#-free--open-source-quick-guide)
+- [🏷️ Pricing Labels](#-pricing-labels)
 - [🎨 Design Tools](#-design-tools)
 - [📐 Prototyping & Wireframing](#-prototyping--wireframing)
 - [🧩 UI Kits & Component Libraries](#-ui-kits--component-libraries)
@@ -40,13 +40,12 @@ If this list helps you, please star the repo and share it with your team.
 - [📚 Learning Resources](#-learning-resources)
 - [🔧 Developer Handoff](#-developer-handoff)
 - [🔌 Plugins & Extensions](#-plugins--extensions)
-- [🙋 How to Help](#-how-to-help)
 - [🤝 Contributing](#-contributing)
 - [📋 Quality Standards](#-quality-standards)
 
 ---
 
-## 🆓 Free & Open-Source Quick Guide
+## 🏷️ Pricing Labels
 
 > Budget-friendly options are clearly labeled in the **Pricing** column across every section.
 
@@ -318,7 +317,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [GSAP](https://gsap.com)                    | High-performance JavaScript animation library for the web | Free / Paid |
 | [Jitter](https://jitter.video)              | Motion design tool for UI animations and social content   | Free / Paid |
 | [LottieFiles](https://lottiefiles.com)      | Lightweight JSON-based animation format and marketplace   | Free / Paid |
-| [Motion One](https://motion.dev)            | Modern animation library for the web                      | Free        |
+| [Motion](https://motion.dev)                 | Modern animation library for the web                      | Free        |
 | [Rive](https://rive.app)                    | Real-time interactive animation tool for apps and games   | Free / Paid |
 | [Spline](https://spline.design)             | 3D design tool for web with real-time collaboration       | Free / Paid |
 
@@ -383,15 +382,6 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [ColorZilla](https://colorzilla.com)                                                               | Advanced color picker and gradient generator |
 | [Dimensions](https://chromewebstore.google.com/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        |
 | [WhatFont](https://getwhatfont.com/)                                                               | Identify fonts on any webpage                |
-
----
-
-## 🙋 How to Help
-
-- Add a tool via a Pull Request (see CONTRIBUTING.md)
-- Request a new tool with the Tool Request issue template
-- Report broken links or incorrect info via the Bug Report issue template
-- Improve descriptions, pricing labels, or category placement
 
 ---
 
