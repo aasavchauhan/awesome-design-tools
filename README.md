@@ -4,7 +4,7 @@
 
 # Awesome UI/UX Tools [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-A community-maintained directory of **156 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
+A community-maintained directory of **157 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
@@ -276,6 +276,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Pexels](https://pexels.com)                       | Free stock photos and videos                                               | Free        |
 | [Photopea](https://photopea.com)                   | Free browser-based image editor with Photoshop-compatible format support   | Free        |
 | [Pixlr](https://pixlr.com)                         | Online photo editor and AI image tools                                     | Free / Paid |
+| [remove.ac](https://remove.ac)                     | Browser-local AI background remover (zero uploads), cloud preview, and API | Free / Paid |
 | [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
 | [Smartmockups](https://www.canva.com/mockups/)     | Browser-based mockup generator, now Canva Mockups                          | Free / Paid |
 | [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
