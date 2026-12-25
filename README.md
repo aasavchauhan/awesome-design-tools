@@ -93,7 +93,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Mockflow](https://mockflow.com)     | Online wireframing suite with sitemap and UI flow tools             | Web            | Free / Paid |
 | [Overflow](https://overflow.io)      | User flow diagramming tool that connects design screens             | Web            | Paid        |
 | [ProtoPie](https://protopie.io)      | High-fidelity, sensor-aware prototyping without code                | macOS, Windows | Free / Paid |
-| [Quant-UX](https://quant-ux.com)     | Open-source prototyping tool with built-in usability testing and analytics | Web            | Free / Self-hosted |
+| [Quant-UX](https://quant-ux.com)     | Open-source prototyping with built-in usability testing             | Web            | Free / Self-hosted |
 | [tldraw](https://tldraw.com)         | Open-source collaborative whiteboard with polished drawing tools    | Web            | Free / Paid |
 | [Whimsical](https://whimsical.com)   | Flowcharts, wireframes, and mind maps in one tool                   | Web            | Free / Paid |
 
