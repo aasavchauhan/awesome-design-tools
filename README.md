@@ -4,7 +4,7 @@
 
 # Awesome UI/UX Tools [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-A community-maintained directory of **156 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
+A community-maintained directory of **157 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
@@ -93,6 +93,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Mockflow](https://mockflow.com)     | Online wireframing suite with sitemap and UI flow tools             | Web            | Free / Paid |
 | [Overflow](https://overflow.io)      | User flow diagramming tool that connects design screens             | Web            | Paid        |
 | [ProtoPie](https://protopie.io)      | High-fidelity, sensor-aware prototyping without code                | macOS, Windows | Free / Paid |
+| [Quant-UX](https://quant-ux.com)     | Open-source prototyping tool with built-in usability testing and analytics | Web            | Free / Self-hosted |
 | [tldraw](https://tldraw.com)         | Open-source collaborative whiteboard with polished drawing tools    | Web            | Free / Paid |
 | [Whimsical](https://whimsical.com)   | Flowcharts, wireframes, and mind maps in one tool                   | Web            | Free / Paid |
 
