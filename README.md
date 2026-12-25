@@ -368,21 +368,21 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 > Helpful plugins for Figma and browser tools.
 
 ### Figma Plugins
-| Plugin                                                                                    | Description                                      |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| [Autoflow](https://figma.com/community/plugin/733902567457592893/Autoflow)                | Draw user flow arrows between frames             |
-| [Blobs](https://figma.com/community/plugin/739208439270091369)                            | Generate organic blob shapes                     |
-| [Content Reel](https://figma.com/community/plugin/731627216655469013)                     | Pull in real text, images, and icons for designs |
-| [Contrast](https://figma.com/community/plugin/748533339900865323/Contrast)                | WCAG contrast checker within Figma               |
-| [Iconify (Figma Plugin)](https://figma.com/community/plugin/735098390272716381)           | Access 100,000+ icons directly in Figma          |
-| [Unsplash (Figma Plugin)](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma       |
+| Plugin                                                                                    | Description                                      | Pricing     |
+| ----------------------------------------------------------------------------------------- | ------------------------------------------------ | ---------   |
+| [Autoflow](https://figma.com/community/plugin/733902567457592893/Autoflow)                | Draw user flow arrows between frames             | Free / Paid |
+| [Blobs](https://figma.com/community/plugin/739208439270091369)                            | Generate organic blob shapes                     | Free        |
+| [Content Reel](https://figma.com/community/plugin/731627216655469013)                     | Pull in real text, images, and icons for designs | Free        |
+| [Contrast](https://figma.com/community/plugin/748533339900865323/Contrast)                | WCAG contrast checker within Figma               | Free        |
+| [Iconify (Figma Plugin)](https://figma.com/community/plugin/735098390272716381)           | Access 100,000+ icons directly in Figma          | Free        |
+| [Unsplash (Figma Plugin)](https://figma.com/community/plugin/738454987945972471/Unsplash) | Insert free stock photos directly in Figma       | Free        |
 
 ### Browser Extensions
-| Extension                                                                                          | Description                                  |
-| -----------                                                                                        | -------------                                |
-| [ColorZilla](https://colorzilla.com)                                                               | Advanced color picker and gradient generator |
-| [Dimensions](https://chromewebstore.google.com/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        |
-| [WhatFont](https://getwhatfont.com/)                                                               | Identify fonts on any webpage                |
+| Extension                                                                                          | Description                                  | Pricing     |
+| -----------                                                                                        | -------------                                | ---------   |
+| [ColorZilla](https://colorzilla.com)                                                               | Advanced color picker and gradient generator | Free        |
+| [Dimensions](https://chromewebstore.google.com/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) | Measure screen dimensions of elements        | Free        |
+| [WhatFont](https://getwhatfont.com/)                                                               | Identify fonts on any webpage                | Free        |
 
 ---
 
