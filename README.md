@@ -4,7 +4,7 @@
 
 # Awesome UI/UX Tools [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-A community-maintained directory of **157 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
+A community-maintained directory of **156 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
@@ -174,7 +174,6 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Magic Hour](https://magichour.ai)          | Browser-based AI video, image, and audio creation and editing platform for creators and teams                            | Free / Paid |
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
-| [Remove.bg](https://remove.bg)              | AI background remover for images                                                                                         | Free / Paid |
 | [Uizard](https://uizard.ai)                 | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
 | [v0](https://v0.app/)                       | Generates React UI components and interfaces from text prompts                                                           | Free / Paid |
 
