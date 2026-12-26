@@ -126,6 +126,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | ------                                                        | -------------                                                   | ---------   |
 | [Adobe Color](https://color.adobe.com)                        | Color wheel, palette exploration, and trend library by Adobe    | Free        |
 | [Atmos](https://atmos.style)                                  | Color system builder for design systems and tokens              | Free / Paid |
+| [Color Matching Game](https://colormatchinggame.io)         | Subtractive 6-tube paint mixer, Hex-to-paint solver, and RYB/HSL color wheel | Free        |
 | [Colorhunt](https://colorhunt.co)                             | Curated color palette library with community voting             | Free        |
 | [Coolors](https://coolors.co)                                 | Color scheme generator with export options                      | Free / Paid |
 | [Free Color Picker](https://free-color-picker.web-free.site/) | HEX, RGB, HSL and OKLCH color converter running in the browser  | Free        |
