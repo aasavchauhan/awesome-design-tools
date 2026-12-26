@@ -134,6 +134,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Khroma](https://khroma.co)                                   | AI-powered color tool that learns your color preferences        | Free        |
 | [Leonardo](https://leonardocolor.io)                          | Open-source color system generator with contrast-aware palettes | Free        |
 | [Paletton](https://paletton.com)                              | Color scheme designer based on color theory rules               | Free        |
+| [Pipette](https://kikuai.dev/pipette/)                        | Pick HEX, RGB or HSL values from a photo in the browser         | Free / Paid |
 | [Poline](https://meodai.github.io/poline)                     | Color palette generator using point-on-line math                | Free        |
 | [Realtime Colors](https://realtimecolors.com)                 | Visualize color palettes on real UI in real-time                | Free        |
 | [Tailwind Palette](https://tailwindcss.com/docs/colors)       | Tailwind's default curated color palette for reference          | Free        |
