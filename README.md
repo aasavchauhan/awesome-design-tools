@@ -280,6 +280,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Shots](https://shots.so)                          | Browser-based mockup creator for polished product screenshots              | Free / Paid |
 | [Smartmockups](https://www.canva.com/mockups/)     | Browser-based mockup generator, now Canva Mockups                          | Free / Paid |
 | [Squoosh](https://squoosh.app)                     | Open-source image compression by Google                                    | Free        |
+| [StayLocalKit Image Cropper](https://staylocalkit.com/tools/universal-image-cropper) | Browser-local aspect-ratio, passport, and circular image cropper (zero uploads) | Free        |
 | [SVGator](https://svgator.com)                     | SVG animation tool without code                                            | Free / Paid |
 | [Swoopshot](https://swoopshot.app/)                | Browser-based tool for creating animated and static 3D device mockups      | Free / Paid |
 | [ThumbsPhoto](https://thumbsphoto.com)             | Browser photo tools: background remover, resize, compress, crop, convert   | Free        |
