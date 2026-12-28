@@ -133,6 +133,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Huemint](https://huemint.com)                                | AI color palette generator for brands, websites, and graphics   | Free        |
 | [Khroma](https://khroma.co)                                   | AI-powered color tool that learns your color preferences        | Free        |
 | [Leonardo](https://leonardocolor.io)                          | Open-source color system generator with contrast-aware palettes | Free        |
+| [Paletteo](https://paletteo.artsvit.com/)                    | Extract colors from photos, check contrast, and export palettes to Figma. | Free / Paid |
 | [Paletton](https://paletton.com)                              | Color scheme designer based on color theory rules               | Free        |
 | [Poline](https://meodai.github.io/poline)                     | Color palette generator using point-on-line math                | Free        |
 | [Realtime Colors](https://realtimecolors.com)                 | Visualize color palettes on real UI in real-time                | Free        |
