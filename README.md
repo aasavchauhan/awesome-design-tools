@@ -239,6 +239,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [axe DevTools](https://deque.com/axe/devtools/)                 | Browser extension for automated accessibility testing             | Free / Paid |
 | [Color Oracle](https://colororacle.org)                         | Color blindness simulator for any screen                          | Free        |
 | [Colour & Contrast](https://colourcontrast.cc)                  | Contrast ratio checker with WCAG levels                           | Free        |
+| [UI Design Audit MCP](https://github.com/R7lab/ui-design-audit-mcp) | Offline MCP server for WCAG 2.1 contrast, design token extraction, and UI/UX audits | Free / Self-hosted |
 | [Inclusive Components](https://inclusive-components.design)     | Accessible UI patterns with examples                              | Free        |
 | [Stark (Figma Plugin)](https://getstark.co)                     | Accessibility checker directly in Figma                           | Free / Paid |
 | [Tota11y](https://github.com/jdan/tota11y)                      | Accessibility visualization toolkit for web pages                 | Free        |
