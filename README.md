@@ -175,6 +175,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Magic Hour](https://magichour.ai)          | Browser-based AI video, image, and audio creation and editing platform for creators and teams                            | Free / Paid |
 | [Midjourney](https://midjourney.com)        | AI image generation for moodboards, illustrations, and concept art                                                       | Paid        |
 | [Relume](https://www.relume.ai/)            | AI site builder generating sitemaps and wireframes for designers                                                         | Free / Paid |
+| [Silt](https://silt.app)                    | Design canvas for a live running React app, where Claude Code, Codex or Cursor edit the real code                        | Free / Paid |
 | [Uizard](https://uizard.ai)                 | AI-powered UI design from screenshots or text descriptions                                                               | Free / Paid |
 | [v0](https://v0.app/)                       | Generates React UI components and interfaces from text prompts                                                           | Free / Paid |
 
