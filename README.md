@@ -316,6 +316,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Awesome UI Motion](https://dxstudio.dev/motion/) | 100 zero-dependency CSS/HTML UI motion presets with timing tokens and AI porting prompts | Free        |
 | [CSS Animation](https://cssanimation.rocks)       | CSS animation tutorials and references                                                   | Free        |
 | [GSAP](https://gsap.com)                          | High-performance JavaScript animation library for the web                                | Free / Paid |
+| [IconKing](https://www.iconking.net/ai) | AI Lottie and animated SVG generator with a real editor — prompt to editable layers and keyframes, export Lottie, dotLottie, animated SVG, GIF, MP4 or WebM | Web | Free / Paid |
 | [Jitter](https://jitter.video)                    | Motion design tool for UI animations and social content                                  | Free / Paid |
 | [LottieFiles](https://lottiefiles.com)            | Lightweight JSON-based animation format and marketplace                                  | Free / Paid |
 | [Motion](https://motion.dev)                      | Modern animation library for the web                                                     | Free        |
