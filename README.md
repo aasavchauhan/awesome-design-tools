@@ -8,6 +8,8 @@ A community-maintained directory of **159 UI/UX design tools and resources** —
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
+💬 [Built a design tool? Show it here](https://github.com/aasavchauhan/awesome-design-tools/discussions/102) · [One tool you cannot live without in 2027?](https://github.com/aasavchauhan/awesome-design-tools/discussions/103)
+
 If this list helps you, please star the repo and share it with your team.
 
 ![GitHub Stars](https://img.shields.io/github/stars/aasavchauhan/awesome-design-tools?style=flat-square&color=yellow)
