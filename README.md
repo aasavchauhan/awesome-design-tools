@@ -147,14 +147,14 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | Tool                                      | Description                                         | Pricing   |
 | ------                                    | -------------                                       | --------- |
 | [Fontjoy](https://fontjoy.com)            | AI-powered font pairing generator                   | Free      |
-| [Fontpair](https://fontpair.co)           | Curated Google Font pairings with visual previews   | Free      |
 | [Font Squirrel](https://fontsquirrel.com) | Free commercial-use fonts with webfont generator    | Free      |
+| [Fontpair](https://fontpair.co)           | Curated Google Font pairings with visual previews   | Free      |
 | [Fonts In Use](https://fontsinuse.com)    | Real-world typography examples and case studies     | Free      |
 | [Fontshare](https://fontshare.com)        | Free fonts from Indian Type Foundry                 | Free      |
 | [Google Fonts](https://fonts.google.com)  | Open-source font library with 1,500+ families       | Free      |
 | [Klim Type Foundry](https://klim.co.nz)   | Independent type foundry                            | Paid      |
-| [Type Scale](https://typescale.com)       | Visual type scale calculator with CSS output        | Free      |
 | [Typ.io](https://typ.io)                  | Font inspiration from real websites                 | Free      |
+| [Type Scale](https://typescale.com)       | Visual type scale calculator with CSS output        | Free      |
 | [Variable Fonts](https://v-fonts.com)     | Directory of variable fonts with live axes previews | Free      |
 
 ---
@@ -234,8 +234,8 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | Tool                                                            | Description                                                       | Pricing     |
 | ------                                                          | -------------                                                     | ---------   |
 | [A11y Project](https://a11yproject.com)                         | Community-driven accessibility resource and checklist             | Free        |
-| [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
 | [Accessibility Insights](https://accessibilityinsights.io)      | Accessibility auditing and testing tools from Microsoft           | Free        |
+| [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
 | [axe DevTools](https://deque.com/axe/devtools/)                 | Browser extension for automated accessibility testing             | Free / Paid |
 | [Color Oracle](https://colororacle.org)                         | Color blindness simulator for any screen                          | Free        |
 | [Colour & Contrast](https://colourcontrast.cc)                  | Contrast ratio checker with WCAG levels                           | Free        |
