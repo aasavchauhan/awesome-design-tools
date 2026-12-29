@@ -4,7 +4,7 @@
 
 # Awesome UI/UX Tools [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-A community-maintained directory of **158 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
+A community-maintained directory of **159 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
@@ -126,6 +126,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | ------                                                        | -------------                                                   | ---------   |
 | [Adobe Color](https://color.adobe.com)                        | Color wheel, palette exploration, and trend library by Adobe    | Free        |
 | [Atmos](https://atmos.style)                                  | Color system builder for design systems and tokens              | Free / Paid |
+| [Color Matching Game](https://colormatchinggame.io)           | Subtractive paint mixer, Hex-to-paint solver, and RYB/HSL wheel | Free        |
 | [Colorhunt](https://colorhunt.co)                             | Curated color palette library with community voting             | Free        |
 | [Coolors](https://coolors.co)                                 | Color scheme generator with export options                      | Free / Paid |
 | [Free Color Picker](https://free-color-picker.web-free.site/) | HEX, RGB, HSL and OKLCH color converter running in the browser  | Free        |
