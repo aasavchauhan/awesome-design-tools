@@ -4,7 +4,7 @@
 
 # Awesome UI/UX Tools [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-A community-maintained directory of **158 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
+A community-maintained directory of **160 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
@@ -69,7 +69,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | ------                                                          | -------------                                                                     | ----------            | ---------          |
 | [Affinity](https://www.affinity.studio/graphic-design-software) | All-in-one vector, raster and layout design app                                   | macOS, Windows, iPad  | Free / Paid        |
 | [Canva](https://canva.com)                                      | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
-| [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)  | Native desktop interface design app that opens and saves .fig files and lets a coding agent edit them over MCP  | macOS, Windows, Linux | Free               |
+| [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Native desktop design app that opens .fig files and supports MCP agent editing    | macOS, Windows, Linux | Free               |
 | [Figma](https://figma.com)                                      | Collaborative design tool with real-time multiplayer, components, and auto-layout | Web, Desktop          | Free / Paid        |
 | [Framer](https://framer.com)                                    | Design tool that bridges design and production code                               | Web                   | Free / Paid        |
 | [Lunacy](https://icons8.com/lunacy)                             | Free design tool compatible with Sketch files and built-in assets                 | Windows, macOS, Linux | Free               |
@@ -148,14 +148,14 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | Tool                                      | Description                                         | Pricing   |
 | ------                                    | -------------                                       | --------- |
 | [Fontjoy](https://fontjoy.com)            | AI-powered font pairing generator                   | Free      |
-| [Fontpair](https://fontpair.co)           | Curated Google Font pairings with visual previews   | Free      |
 | [Font Squirrel](https://fontsquirrel.com) | Free commercial-use fonts with webfont generator    | Free      |
+| [Fontpair](https://fontpair.co)           | Curated Google Font pairings with visual previews   | Free      |
 | [Fonts In Use](https://fontsinuse.com)    | Real-world typography examples and case studies     | Free      |
 | [Fontshare](https://fontshare.com)        | Free fonts from Indian Type Foundry                 | Free      |
 | [Google Fonts](https://fonts.google.com)  | Open-source font library with 1,500+ families       | Free      |
 | [Klim Type Foundry](https://klim.co.nz)   | Independent type foundry                            | Paid      |
-| [Type Scale](https://typescale.com)       | Visual type scale calculator with CSS output        | Free      |
 | [Typ.io](https://typ.io)                  | Font inspiration from real websites                 | Free      |
+| [Type Scale](https://typescale.com)       | Visual type scale calculator with CSS output        | Free      |
 | [Variable Fonts](https://v-fonts.com)     | Directory of variable fonts with live axes previews | Free      |
 
 ---
@@ -235,8 +235,8 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | Tool                                                            | Description                                                       | Pricing     |
 | ------                                                          | -------------                                                     | ---------   |
 | [A11y Project](https://a11yproject.com)                         | Community-driven accessibility resource and checklist             | Free        |
-| [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
 | [Accessibility Insights](https://accessibilityinsights.io)      | Accessibility auditing and testing tools from Microsoft           | Free        |
+| [Accessible Brand Colors](https://abc.useallfive.com)           | Check brand color accessibility across combinations               | Free        |
 | [axe DevTools](https://deque.com/axe/devtools/)                 | Browser extension for automated accessibility testing             | Free / Paid |
 | [Color Oracle](https://colororacle.org)                         | Color blindness simulator for any screen                          | Free        |
 | [Colour & Contrast](https://colourcontrast.cc)                  | Contrast ratio checker with WCAG levels                           | Free        |
@@ -317,6 +317,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Awesome UI Motion](https://dxstudio.dev/motion/) | 100 zero-dependency CSS/HTML UI motion presets with timing tokens and AI porting prompts | Free        |
 | [CSS Animation](https://cssanimation.rocks)       | CSS animation tutorials and references                                                   | Free        |
 | [GSAP](https://gsap.com)                          | High-performance JavaScript animation library for the web                                | Free / Paid |
+| [IconKing](https://iconking.net)                  | AI Lottie and animated SVG generator with an editable editor                             | Free / Paid |
 | [Jitter](https://jitter.video)                    | Motion design tool for UI animations and social content                                  | Free / Paid |
 | [LottieFiles](https://lottiefiles.com)            | Lightweight JSON-based animation format and marketplace                                  | Free / Paid |
 | [Motion](https://motion.dev)                      | Modern animation library for the web                                                     | Free        |
