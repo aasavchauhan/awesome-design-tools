@@ -4,7 +4,7 @@
 
 # Awesome UI/UX Tools [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
-A community-maintained directory of **159 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
+A community-maintained directory of **160 UI/UX design tools and resources** — plus 13 learning resources — covering prototyping, design systems, accessibility, AI design, color, typography, icons, animation, and developer handoff, with free and paid options clearly labeled.
 
 [Contribute](CONTRIBUTING.md) · [Report Issue](https://github.com/aasavchauhan/awesome-design-tools/issues/new/choose) · [Request Tool](https://github.com/aasavchauhan/awesome-design-tools/issues/new?template=tool-request.md)
 
@@ -69,6 +69,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | ------                                                          | -------------                                                                     | ----------            | ---------          |
 | [Affinity](https://www.affinity.studio/graphic-design-software) | All-in-one vector, raster and layout design app                                   | macOS, Windows, iPad  | Free / Paid        |
 | [Canva](https://canva.com)                                      | Graphic design tool for templates and quick mockups                               | Web, Mobile           | Free / Paid        |
+| [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Native desktop design app that opens .fig files and supports MCP agent editing    | macOS, Windows, Linux | Free               |
 | [Figma](https://figma.com)                                      | Collaborative design tool with real-time multiplayer, components, and auto-layout | Web, Desktop          | Free / Paid        |
 | [Framer](https://framer.com)                                    | Design tool that bridges design and production code                               | Web                   | Free / Paid        |
 | [Lunacy](https://icons8.com/lunacy)                             | Free design tool compatible with Sketch files and built-in assets                 | Windows, macOS, Linux | Free               |
