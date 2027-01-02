@@ -285,6 +285,7 @@ New to UI/UX? Jump to [Beginner-Friendly (Start Here)](#beginner-friendly-start-
 | [Swoopshot](https://swoopshot.app/)                | Browser-based tool for creating animated and static 3D device mockups      | Free / Paid |
 | [ThumbsPhoto](https://thumbsphoto.com)             | Browser photo tools: background remover, resize, compress, crop, convert   | Free        |
 | [Unsplash](https://unsplash.com)                   | High-quality free photos for commercial use                                | Free        |
+| [WOBverse](https://wobverse.com)                   | Browser photo editor and animator with on-device cutout, retouch, LUTs, and GIF/video export | Free        |
 
 ---
 
